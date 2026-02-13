@@ -10,6 +10,17 @@
     "slug": "solana-expo-kit-ai",
     "android": {
       "package": "com.anonymous.kitexpouniwind"
-    }
+    },
+    "plugins": [
+      [
+        "llama.rn",
+        {
+          "enableEntitlements": true,
+          "entitlementsProfile": "production",
+          "forceCxx20": true,
+          "enableOpenCL": true
+        }
+      ]
+    ]
   }
 }
